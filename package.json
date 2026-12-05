@@ -125,8 +125,18 @@
   "overrides": {
     "serialize-javascript": "^7.0.5",
     "diff": "^8.0.4",
-    "markdown-it": "^14.2.0",
-    "fast-uri": "^3.1.2",
-    "picomatch": "^2.3.2"
+    "markdown-it": "^14.3.3",
+    "fast-uri": "^3.1.9",
+    "picomatch": "^2.3.2",
+    "glob": "^15.0.0",
+    "@vscode/test-cli": {
+      "minimatch": "^11.0.10"
+    },
+    "mocha": {
+      "minimatch": "^11.0.10"
+    },
+    "test-exclude": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
